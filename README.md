@@ -91,6 +91,17 @@ The tests cover:
 - Handling PDFs without extractable text.
 - Saving extracted text to a file.
 
+## Screenshots
+
+### PDF Text Extraction
+![PDF Extraction](screenshots/pdf-extraction-success.png)
+
+### Extracted Text Output
+![Extracted Text](screenshots/extracted-text-output.png)
+
+### Automated Tests
+![Pytest Results](screenshots/pytest-results.png)
+
 ## Limitations
 
 - Designed for text-based PDFs.
