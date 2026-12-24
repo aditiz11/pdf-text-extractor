@@ -1,0 +1,19 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Pytest
+.pytest_cache/
+
+# Generated output
+extracted_text.txt
+
+# PDF documents (keep local test PDFs private)
+*.pdf
+
+# Environment variables
+.env
